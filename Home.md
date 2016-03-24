@@ -1,7 +1,7 @@
 # Welcome to the mmaclone wiki!(Under Construction)
 
 ## About this project
-I am a fan of the `Wolfram Mathematica`, it is a fantastic tool to fiddle around with equations or analyze the experimental data and do a lot of cool stuffs. Having spent plenty of time on it, I think it is a good way to test my understanding by cloning it from scratch. Albeit I have spent a lot of time on it, due to my lack of experience, the project is still somewhat elementary, and has many design errors which are impossible to fix without a thorough refactor. Anyway, considering my limited coding skills, I am still quite gratified that the program runs smoothly and could execute some non-trivial programs nicely.  
+I am a `Wolfram Mathematica` enthusiast, it is a fantastic tool to fiddle around with equations or analyze the experimental data and do a lot of cool stuffs. Having spent plenty of time on it, I think it is a good way to test my understanding by cloning it from scratch. Albeit I have spent a lot of time on it, due to my lack of experience, the project is still somewhat elementary, and has many design errors which are impossible to fix without a thorough refactor. Anyway, considering my limited coding skills, I am still quite gratified that the program runs smoothly and could execute some non-trivial programs nicely.  
 
 ## Details of implementation
 ### Parser
